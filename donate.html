@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate Now | Khidmat Welfare Community</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-hand-holding-heart"></i>
+                <span>Khidmat <strong>Welfare</strong></span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#about">About Us</a>
+                <a href="index.html#impact">Our Impact</a>
+                <a href="index.html#news">News & Events</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="donate.html" class="btn-nav active-nav">Donate Now</a>
+                <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle Dark Mode"
+                    title="Toggle Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </nav>
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <span class="badge">Secure & Transparent Giving</span>
+            <h1>Donate to Khidmat Welfare Community</h1>
+            <p>Your Zakat, Sadqah, and donations directly fund ration drives, free healthcare, education, and clean
+                water projects.</p>
+        </div>
+    </section>
+
+    <!-- Donation Form Section -->
+    <section class="donate-section">
+        <div class="container donate-layout">
+
+            <!-- Left: Donation Form -->
+            <form id="donationForm" class="donate-card">
+                <h2>Complete Your Donation</h2>
+
+                <!-- Frequency -->
+                <div class="form-group">
+                    <label>Donation Frequency</label>
+                    <div class="segmented-group" id="frequencyGroup">
+                        <button type="button" class="seg-btn active" data-value="One-Time">One-Time</button>
+                        <button type="button" class="seg-btn" data-value="Monthly">Monthly Recurring</button>
+                    </div>
+                </div>
+
+                <!-- Category -->
+                <div class="form-group">
+                    <label>Donation Category</label>
+                    <div class="segmented-group" id="categoryGroup">
+                        <button type="button" class="seg-btn active" data-value="General Donation">General</button>
+                        <button type="button" class="seg-btn" data-value="Zakat">Zakat</button>
+                        <button type="button" class="seg-btn" data-value="Sadqah">Sadqah</button>
+                    </div>
+                </div>
+
+                <!-- Amount Selection -->
+                <div class="form-group">
+                    <label>Select Amount (PKR)</label>
+                    <div class="amount-grid">
+                        <button type="button" class="amount-btn" data-amount="1000">PKR 1,000</button>
+                        <button type="button" class="amount-btn active" data-amount="5000">PKR 5,000</button>
+                        <button type="button" class="amount-btn" data-amount="10000">PKR 10,000</button>
+                        <button type="button" class="amount-btn" data-amount="25000">PKR 25,000</button>
+                    </div>
+                    <input type="number" id="customAmount" class="input-control mt-10"
+                        placeholder="Or enter custom amount in PKR (min 500)" min="500">
+                </div>
+
+                <!-- Program -->
+                <div class="form-group">
+                    <label for="programSelect">Select Welfare Program</label>
+                    <select id="programSelect" class="input-control">
+                        <option value="Ration & Dastarkhwan">Ration & Dastarkhwan</option>
+                        <option value="Free Healthcare & Medical Camps">Free Healthcare & Medical Camps</option>
+                        <option value="Education & Youth Skills">Education & Youth Skills</option>
+                        <option value="Clean Water & RO Plants">Clean Water & RO Plants</option>
+                        <option value="Emergency Relief Fund">Emergency Relief Fund</option>
+                    </select>
+                </div>
+
+                <!-- Payment Method -->
+                <div class="form-group">
+                    <label for="paymentMethod">Payment Method</label>
+                    <select id="paymentMethod" class="input-control">
+                        <option value="Bank Transfer / IBFT">Bank Transfer / IBFT</option>
+                        <option value="JazzCash / EasyPaisa">JazzCash / EasyPaisa</option>
+                        <option value="Debit / Credit Card">Debit / Credit Card</option>
+                    </select>
+                </div>
+
+                <!-- Donor Info -->
+                <div class="two-col">
+                    <div class="form-group">
+                        <label for="donorName">Full Name</label>
+                        <input type="text" id="donorName" class="input-control" placeholder="e.g. Ali Raza" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="donorPhone">Phone / WhatsApp</label>
+                        <input type="tel" id="donorPhone" class="input-control" placeholder="03XX-XXXXXXX" required>
+                    </div>
+                </div>
+
+                <div class="two-col">
+                    <div class="form-group">
+                        <label for="donorEmail">Email (for receipt)</label>
+                        <input type="email" id="donorEmail" class="input-control" placeholder="name@example.com"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="donorCity">City</label>
+                        <input type="text" id="donorCity" class="input-control" placeholder="Karachi" required>
+                    </div>
+                </div>
+
+                <div class="form-group checkbox-row">
+                    <input type="checkbox" id="anonymousCheck">
+                    <label for="anonymousCheck">Keep my donation anonymous in public reports</label>
+                </div>
+
+                <button type="submit" class="btn-primary btn-full">
+                    <i class="fa-solid fa-lock"></i> Proceed to Donate
+                </button>
+
+                <div id="donationConfirmation" class="confirmation-box" style="display: none;"></div>
+                <div class="history-card" id="donationHistoryCard">
+                    <div class="history-header">
+                        <h3>Recent Donations (Saved Locally)</h3>
+                        <button type="button" id="clearDonationsBtn" class="btn-small-danger">Clear History</button>
+                    </div>
+                    <div id="donationHistoryList" class="history-list">
+                        <p class="empty-msg">Abhi tak koi donation save nahi hua.</p>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Right: Summary & Bank Details -->
+            <aside class="donate-sidebar">
+                <div class="summary-card">
+                    <h3>Donation Summary</h3>
+                    <div class="summary-row">
+                        <span>Frequency</span>
+                        <strong id="sumFrequency">One-Time</strong>
+                    </div>
+                    <div class="summary-row">
+                        <span>Category</span>
+                        <strong id="sumCategory">General Donation</strong>
+                    </div>
+                    <div class="summary-row">
+                        <span>Program</span>
+                        <strong id="sumProgram">Ration & Dastarkhwan</strong>
+                    </div>
+                    <div class="summary-row">
+                        <span>Payment</span>
+                        <strong id="sumPayment">Bank Transfer / IBFT</strong>
+                    </div>
+                    <hr>
+                    <div class="summary-total">
+                        <span>Total Amount</span>
+                        <strong id="sumAmount">PKR 5,000</strong>
+                    </div>
+                </div>
+
+                <div class="bank-card">
+                    <h3><i class="fa-solid fa-building-columns"></i> Direct Bank Transfer</h3>
+                    <p><strong>Account Title:</strong> Khidmat Welfare Community</p>
+                    <p><strong>Bank:</strong> Meezan Bank Ltd.</p>
+                    <p><strong>Account #:</strong> 0123-4567890123</p>
+                    <p><strong>IBAN:</strong> PK36MEZN0001234567890123</p>
+                    <small>Transfer ke baad receipt WhatsApp par 0300-1234567 par bhejein.</small>
+                </div>
+            </aside>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo footer-logo">
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+                    <span>Khidmat <strong>Welfare</strong></span>
+                </a>
+                <p>Dedicated to serving humanity with transparency, dignity, and compassion across Pakistan.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#impact">Social Impact</a></li>
+                    <li><a href="donate.html">Donate Now</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <ul class="contact-info">
+                    <li><i class="fa-solid fa-phone"></i> +92 300 1234567</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@khidmatwelfare.org</li>
+                    <li><i class="fa-solid fa-location-dot"></i> Main Office, Karachi, Pakistan</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Khidmat Welfare Community. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khidmat Welfare Community | Serving Humanity</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Icons ke liye Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-hand-holding-heart"></i>
+                <span>Khidmat <strong>Welfare</strong></span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#impact">Our Impact</a>
+                <a href="#news">News & Events</a>
+                <a href="#contact">Contact</a>
+                <a href="donate.html" class="btn-nav">Donate Now</a>
+                <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle Dark Mode"
+                    title="Toggle Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </nav>
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <!-- Hero Slider Section -->
+    <section id="home" class="hero-slider">
+        <div class="hero-track" id="heroTrack">
+            <!-- Slide 1 -->
+            <div class="hero-slide"
+                style="background-image: url('https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1600&q=80');">
+                <div class="hero-overlay">
+                    <div class="container hero-content">
+                        <h1>Serving Humanity,<br>Empowering Communities</h1>
+                        <p>Khidmat Welfare Community is dedicated to providing food, healthcare, education, and
+                            emergency relief across Pakistan.</p>
+                        <div class="hero-buttons">
+                            <a href="donate.html" class="btn-primary">Donate Now</a>
+                            <a href="about-program.html" class="btn-secondary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="hero-slide"
+                style="background-image: url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1600&q=80');">
+                <div class="hero-overlay">
+                    <div class="container hero-content">
+                        <h1>Free Healthcare &<br>Medical Camps</h1>
+                        <p>Bringing quality OPD checkups, eye care, and essential medicines directly to underserved
+                            neighborhoods.</p>
+                        <div class="hero-buttons">
+                            <a href="donate.html" class="btn-primary">Sponsor a Camp</a>
+                            <a href="#impact" class="btn-secondary">Our Impact</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="hero-slide"
+                style="background-image: url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1600&q=80');">
+                <div class="hero-overlay">
+                    <div class="container hero-content">
+                        <h1>Ration Drives &<br>Youth Education</h1>
+                        <p>Supporting families with monthly rashan packages while equipping students with modern skills.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="donate.html" class="btn-primary">Donate Ration</a>
+                            <a href="#news" class="btn-secondary">Latest Updates</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button type="button" class="hero-arrow prev" id="heroPrev" aria-label="Previous Slide">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button type="button" class="hero-arrow next" id="heroNext" aria-label="Next Slide">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <div class="hero-dots" id="heroDots">
+            <button type="button" class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+            <button type="button" class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+            <button type="button" class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+        </div>
+    </section>
+
+    <!-- Quick Action Cards (Hero ke neeche overlay) -->
+    <section class="quick-actions">
+        <div class="container actions-grid">
+            <div class="action-card">
+                <i class="fa-solid fa-heart-circle-plus"></i>
+                <h3>Online Donation</h3>
+                <p>Contribute Zakat, Sadqah, or general donations safely.</p>
+                <a href="donate.html">Donate Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="action-card">
+                <i class="fa-solid fa-people-group"></i>
+                <h3>Become a Volunteer</h3>
+                <p>Join our ground team and help serve your neighborhood.</p>
+                <a href="#contact">Register <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="action-card">
+                <i class="fa-solid fa-truck-medical"></i>
+                <h3>Emergency Relief</h3>
+                <p>24/7 ambulance, ration requests, and urgent medical aid.</p>
+                <a href="#contact">Request Help <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Tabbed Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Khidmat Welfare Community</h2>
+                <p>Committed to transparency, compassion, and sustainable community growth.</p>
+            </div>
+
+            <div class="tabs-wrapper">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="who">Who We Are</button>
+                    <button class="tab-btn" data-tab="vision">Our Vision</button>
+                    <button class="tab-btn" data-tab="mission">Our Mission</button>
+                    <button class="tab-btn" data-tab="values">Our Values</button>
+                </div>
+
+                <div class="tab-content-area">
+                    <div class="tab-pane active" id="who">
+                        <div class="tab-flex">
+                            <div class="tab-text">
+                                <h3>Who We Are</h3>
+                                <p>Khidmat Welfare Community is a non-profit organization established to uplift
+                                    underprivileged families. From daily meal drives to free medical camps and
+                                    vocational training, our network serves communities with dignity and speed.</p>
+                                <a href="#impact" class="text-link">Explore Our Work <i
+                                        class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                            <div class="tab-image">
+                                <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80"
+                                    alt="Community Welfare Work">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane" id="vision">
+                        <div class="tab-flex">
+                            <div class="tab-text">
+                                <h3>Our Vision</h3>
+                                <p>To build a self-reliant, compassionate society where every individual has access to
+                                    basic necessities—food, healthcare, clean water, and quality education.</p>
+                            </div>
+                            <div class="tab-image">
+                                <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=80"
+                                    alt="Our Vision">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane" id="mission">
+                        <div class="tab-flex">
+                            <div class="tab-text">
+                                <h3>Our Mission</h3>
+                                <p>Delivering timely, transparent, and dignified welfare services by mobilizing
+                                    volunteers, donors, and local leaders to solve real community challenges.</p>
+                            </div>
+                            <div class="tab-image">
+                                <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=800&q=80"
+                                    alt="Our Mission">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane" id="values">
+                        <div class="tab-flex">
+                            <div class="tab-text">
+                                <h3>Our Values</h3>
+                                <p>Integrity, Empathy, Transparency, and Service First guide every project we
+                                    undertake—ensuring every rupee donated reaches those who truly need it.</p>
+                            </div>
+                            <div class="tab-image">
+                                <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80"
+                                    alt="Our Values">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Helpline / App Banner -->
+    <section class="banner-section" id="donate">
+        <div class="container banner-flex">
+            <div class="banner-text">
+                <h2>24/7 Khidmat Helpline & Ration Support</h2>
+                <p>Need urgent medical assistance, ambulance service, or want to sponsor a family's monthly ration?
+                    Reach out directly to our helpline anytime.</p>
+                <div class="banner-actions">
+                    <a href="tel:+923001234567" class="btn-primary"><i class="fa-solid fa-phone"></i> 0300-1234567</a>
+                    <a href="#receipt-modal" id="openReceiptBtn" class="btn-outline">Send Donation Receipt</a>
+                </div>
+            </div>
+            <div class="banner-stats">
+                <div class="stat-box">
+                    <h3>50K+</h3>
+                    <span>Families Helped</span>
+                </div>
+                <div class="stat-box">
+                    <h3>120+</h3>
+                    <span>Medical Camps</span>
+                </div>
+                <div class="stat-box">
+                    <h3>500+</h3>
+                    <span>Active Volunteers</span>
+                </div>
+                <div class="stat-box">
+                    <h3>24/7</h3>
+                    <span>Emergency Support</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Impact Grid -->
+    <section id="impact" class="impact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Social Impact & Initiatives</h2>
+                <p>Empowering communities, embracing inclusion, and driving meaningful change.</p>
+            </div>
+
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="icon-box"><i class="fa-solid fa-bowl-food"></i></div>
+                    <h3>Ration & Dastarkhwan</h3>
+                    <p>Monthly rashan packages for widows and daily-wage families, plus daily cooked meals.</p>
+                    <a href="#contact">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="impact-card">
+                    <div class="icon-box"><i class="fa-solid fa-stethoscope"></i></div>
+                    <h3>Free Healthcare</h3>
+                    <p>Free OPD clinics, eye camps, medicines, and maternal healthcare services.</p>
+                    <a href="#contact">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="impact-card">
+                    <div class="icon-box"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>Education & Skills</h3>
+                    <p>Scholarships for deserving students and free vocational IT training for youth.</p>
+                    <a href="#contact">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="impact-card">
+                    <div class="icon-box"><i class="fa-solid fa-faucet-drip"></i></div>
+                    <h3>Clean Water</h3>
+                    <p>Installation of RO plants and solar water pumps in water-scarce areas.</p>
+                    <a href="#contact">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News & Updates -->
+    <section id="news" class="news-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Latest News & Updates</h2>
+                <p>Stay informed about our recent drives, relief efforts, and upcoming events.</p>
+            </div>
+
+            <div class="news-grid">
+                <article class="news-card">
+                    <img src="https://images.unsplash.com/photo-1593113630400-ea4288922497?auto=format&fit=crop&w=600&q=80"
+                        alt="Ration Drive">
+                    <div class="news-body">
+                        <span class="news-date">December 2026</span>
+                        <h3>Winter Ration Drive Distributes 1,000+ Packages</h3>
+                        <p>Our volunteers successfully distributed winter essentials and food bags across underserved
+                            areas.</p>
+                        <a href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=600&q=80"
+                        alt="Medical Camp">
+                    <div class="news-body">
+                        <span class="news-date">November 2026</span>
+                        <h3>Free Eye & General Medical Camp Organized</h3>
+                        <p>Over 450 patients received free checkups, prescription glasses, and essential medicines.</p>
+                        <a href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80"
+                        alt="Education Program">
+                    <div class="news-body">
+                        <span class="news-date">October 2026</span>
+                        <h3>New Community Learning Center Inaugurated</h3>
+                        <p>Empowering youth with free digital literacy and basic schooling facilities.</p>
+                        <a href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form / Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+                    <span>Khidmat <strong>Welfare</strong></span>
+                </a>
+                <p>Dedicated to serving humanity with transparency, dignity, and compassion across Pakistan.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="https://wa.me/923001234567?text=Assalam-o-Alaikum%20Khidmat%20Welfare%20Community"
+                        target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#impact">Social Impact</a></li>
+                    <li><a href="#news">News & Events</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <ul class="contact-info">
+                    <li><i class="fa-solid fa-phone"></i> +92 300 1234567</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@khidmatwelfare.org</li>
+                    <li><i class="fa-solid fa-location-dot"></i> Main Office, Karachi, Pakistan</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Inquiry</h4>
+                <form id="contactForm" class="footer-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email / Phone" required>
+                    <textarea rows="2" placeholder="Message" required></textarea>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                    <p id="formMessage" class="form-msg"></p>
+                </form>
+                <div id="savedInquiriesBox" class="saved-inquiries" style="display: none;">
+                    <h5>Saved Inquiries (<span id="inquiryCount">0</span>)</h5>
+                    <ul id="inquiryList"></ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Khidmat Welfare Community. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Donation Receipt Modal -->
+    <div id="receiptModal" class="modal-backdrop" aria-hidden="true">
+        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="receiptModalTitle">
+            <div class="modal-header">
+                <h3 id="receiptModalTitle"><i class="fa-solid fa-receipt"></i> Donation Slip & Receipt Sender</h3>
+                <button type="button" id="closeReceiptModal" class="modal-close" aria-label="Close">&times;</button>
+            </div>
+
+            <form id="receiptForm" class="modal-body">
+                <div class="two-col">
+                    <div class="form-group">
+                        <label for="recDonorName">Donor Name</label>
+                        <input type="text" id="recDonorName" class="input-control" placeholder="e.g. Ayesha Khan"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="recTrackingId">Tracking / Reference ID</label>
+                        <input type="text" id="recTrackingId" class="input-control" placeholder="KWC-123456" required>
+                    </div>
+                </div>
+
+                <div class="two-col">
+                    <div class="form-group">
+                        <label for="recAmount">Amount (PKR)</label>
+                        <input type="number" id="recAmount" class="input-control" placeholder="5000" min="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="recMethod">Payment Method</label>
+                        <select id="recMethod" class="input-control">
+                            <option value="Bank Transfer / IBFT">Bank Transfer / IBFT</option>
+                            <option value="JazzCash / EasyPaisa">JazzCash / EasyPaisa</option>
+                            <option value="Debit / Credit Card">Debit / Credit Card</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="recFile">Attach Payment Screenshot / Slip (Optional)</label>
+                    <input type="file" id="recFile" class="input-control" accept="image/*,.pdf">
+                </div>
+
+                <!-- Live Slip Preview -->
+                <div class="slip-preview" id="slipPreview">
+                    <div class="slip-top">
+                        <div>
+                            <strong>Khidmat Welfare Community</strong>
+                            <small>Official Donation Slip</small>
+                        </div>
+                        <span class="slip-badge" id="slipIdText">KWC-000000</span>
+                    </div>
+                    <div class="slip-grid">
+                        <div><span>Donor:</span> <strong id="slipDonor">-</strong></div>
+                        <div><span>Amount:</span> <strong id="slipAmount">PKR 0</strong></div>
+                        <div><span>Method:</span> <strong id="slipMethod">Bank Transfer / IBFT</strong></div>
+                        <div><span>Attachment:</span> <strong id="slipFileName">None</strong></div>
+                    </div>
+                </div>
+
+                <div class="modal-actions">
+                    <button type="submit" class="btn-primary"><i class="fa-brands fa-whatsapp"></i> Send via
+                        WhatsApp</button>
+                    <button type="button" id="emailReceiptBtn" class="btn-secondary"><i
+                            class="fa-solid fa-envelope"></i> Send via Email</button>
+                    <button type="button" id="printSlipBtn" class="btn-outline-dark"><i class="fa-solid fa-print"></i>
+                        Print Slip</button>
+                </div>
+                <p id="receiptStatus" class="form-msg" style="display: none;"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/923001234567?text=Assalam-o-Alaikum%20Khidmat%20Welfare%2C%20mujhe%20madad%20/%20donation%20ki%20maloomat%20chahiye."
+        class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+        title="WhatsApp Helpline">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    
+    <script src="script.js"></script>
+</body>
+
+</html>

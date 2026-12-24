@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programs & Impact | Khidmat Welfare Community</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-hand-holding-heart"></i>
+                <span>Khidmat <strong>Welfare</strong></span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html#home">Home</a>
+                <a href="about-program.html" class="active-link">Programs</a>
+                <a href="index.html#about">About Us</a>
+                <a href="index.html#impact">Our Impact</a>
+                <a href="index.html#news">News & Events</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="donate.html" class="btn-nav">Donate Now</a>
+                <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </nav>
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <span class="badge">Inside Khidmat Welfare</span>
+            <h1>Our Programs, Governance & Community Impact</h1>
+            <p>Explore how every welfare initiative is planned, audited, and delivered across Pakistan with measurable results.</p>
+        </div>
+    </section>
+
+    <!-- Filterable Welfare Programs -->
+    <section class="programs-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Core Welfare Initiatives</h2>
+                <p>Filter programs by focus area to see eligibility, coverage, and direct sponsorship options.</p>
+            </div>
+
+            <div class="filter-bar" id="programFilterBar">
+                <button type="button" class="filter-btn active" data-filter="all">All Programs</button>
+                <button type="button" class="filter-btn" data-filter="food">Food & Relief</button>
+                <button type="button" class="filter-btn" data-filter="health">Healthcare</button>
+                <button type="button" class="filter-btn" data-filter="education">Education & Water</button>
+            </div>
+
+            <div class="programs-grid" id="programsGrid">
+                <div class="program-card" data-category="food">
+                    <span class="prog-tag">Food & Relief</span>
+                    <h3>Monthly Rashan & Dastarkhwan</h3>
+                    <p>Sealed flour, pulses, oil, sugar, and tea bags delivered to verified widow-headed and daily-wage households, plus daily hot meals.</p>
+                    <div class="prog-meta">
+                        <span><i class="fa-solid fa-users"></i> 18,500+ families/yr</span>
+                        <a href="donate.html">Sponsor <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="program-card" data-category="health">
+                    <span class="prog-tag">Healthcare</span>
+                    <h3>Mobile Medical & Eye Camps</h3>
+                    <p>Specialist OPD doctors, cataract screening, free prescription glasses, maternal care, and essential pharmacy support.</p>
+                    <div class="prog-meta">
+                        <span><i class="fa-solid fa-stethoscope"></i> 120+ camps held</span>
+                        <a href="donate.html">Sponsor <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="program-card" data-category="education">
+                    <span class="prog-tag">Education & Water</span>
+                    <h3>Community Schools & IT Labs</h3>
+                    <p>Tuition waivers, books, uniforms, and hands-on freelancing/computer courses for underserved youth.</p>
+                    <div class="prog-meta">
+                        <span><i class="fa-solid fa-graduation-cap"></i> 3,200+ students</span>
+                        <a href="donate.html">Sponsor <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="program-card" data-category="education">
+                    <span class="prog-tag">Education & Water</span>
+                    <h3>Solar RO Water Filtration</h3>
+                    <p>Community-owned reverse osmosis and solar water units reducing waterborne illnesses in peri-urban belts.</p>
+                    <div class="prog-meta">
+                        <span><i class="fa-solid fa-faucet-drip"></i> 42 active plants</span>
+                        <a href="donate.html">Sponsor <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transparency & Accountability -->
+    <section class="governance-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Transparency & Accountability</h2>
+                <p>Built on strict fund segregation so Zakat, Sadqah, and general donations stay strictly in their designated pools.</p>
+            </div>
+
+            <div class="governance-grid">
+                <div class="gov-card">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h3>100% Zakat Segregation</h3>
+                    <p>Zakat funds are tracked in a dedicated ledger and distributed exclusively to Shariah-eligible beneficiaries.</p>
+                </div>
+                <div class="gov-card">
+                    <i class="fa-solid fa-clipboard-check"></i>
+                    <h3>Field Verification</h3>
+                    <p>Every household and clinic request undergoes door-to-door or medical verification before approval.</p>
+                </div>
+                <div class="gov-card">
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+                    <h3>Quarterly Reporting</h3>
+                    <p>Itemized receipts, vendor invoices, and distribution summaries are archived for donor review.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey Timeline -->
+    <section class="timeline-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Journey & Milestones</h2>
+                <p>Steady expansion driven by volunteers, doctors, and everyday donors.</p>
+            </div>
+
+            <div class="timeline-list">
+                <div class="timeline-item">
+                    <span class="year">Phase 1</span>
+                    <div>
+                        <h4>Neighborhood Ration & Ambulance Desk</h4>
+                        <p>Started with emergency transport coordination and weekend food boxes for local families.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">Phase 2</span>
+                    <div>
+                        <h4>Mobile Clinics & Clean Water Push</h4>
+                        <p>Expanded into recurring eye/dental camps and solar RO installations across high-need zones.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">Phase 3</span>
+                    <div>
+                        <h4>Digital Receipts & Youth Skill Hubs</h4>
+                        <p>Introduced faster tracking IDs, vocational cohorts, and multi-city volunteer chapters.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo footer-logo">
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+                    <span>Khidmat <strong>Welfare</strong></span>
+                </a>
+                <p>Dedicated to serving humanity with transparency, dignity, and compassion across Pakistan.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://wa.me/923001234567" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="about-program.html">Programs & Impact</a></li>
+                    <li><a href="index.html#news">News & Events</a></li>
+                    <li><a href="donate.html">Donate Now</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <ul class="contact-info">
+                    <li><i class="fa-solid fa-phone"></i> +92 300 1234567</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@khidmatwelfare.org</li>
+                    <li><i class="fa-solid fa-location-dot"></i> Main Office, Karachi, Pakistan</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Khidmat Welfare Community. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a
+        href="https://wa.me/923001234567?text=Assalam-o-Alaikum%20Khidmat%20Welfare%2C%20mujhe%20programs%20ki%20maloomat%20chahiye."
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat on WhatsApp"
+        title="WhatsApp Helpline"
+    >
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
